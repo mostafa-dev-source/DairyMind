@@ -1,0 +1,4 @@
+id,name,route,share,reliability
+SUP-QA,Peninsula Milk Cooperative,Qatar domestic,0.56,0.96
+SUP-SA,Najd Dairy Ingredients,Abu Samra land corridor,0.32,0.91
+SUP-PORT,Gulf Cold Freight,Hamad Port,0.12,0.9

@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "history_days": 730,
+  "holdout_days": 30,
+  "counts": {
+    "products.csv": 3,
+    "assets.csv": 7,
+    "suppliers.csv": 3,
+    "customers.csv": 4,
+    "operations.csv": 2190,
+    "batches.csv": 2190,
+    "temperatures.csv": 40880,
+    "equipment_events.csv": 91,
+    "quality.csv": 2190,
+    "batch_movements.csv": 8760,
+    "daily_costs.csv": 730,
+    "daily_supply.csv": 2190,
+    "holdout_future_30_days.csv": 90
+  },
+  "units": "kg finished product; L raw milk; QAR; Celsius",
+  "holdout": "evaluation only; never train or infer from future outcomes"
+}

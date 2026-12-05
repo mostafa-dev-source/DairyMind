@@ -1,0 +1,4 @@
+product_id,raw_milk_l_per_kg,production_cost_qar_per_kg,sale_price_qar_per_kg,shelf_life_days,storage_max_c
+MILK,1,3,5,7,5
+YOGURT,1.1,4,7,21,5
+CHEESE,8,18,30,45,5

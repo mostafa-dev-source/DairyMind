@@ -1,0 +1,8 @@
+asset_id,asset_type,factory_id,capacity_kg,temperature_limit_c
+ROOM01,cold_room,F01,10000,5
+ROOM02,cold_room,F01,10000,5
+TANK01,tank,F01,5000,5
+TRUCK01,truck,F01,5000,5
+TRUCK02,truck,F01,5000,5
+OUTSIDE,ambient,F01,5000,
+PROD01,production_room,F01,5000,

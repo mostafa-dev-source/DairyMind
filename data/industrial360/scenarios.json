@@ -1,0 +1,17 @@
+[
+  {
+    "id": "compound_crisis",
+    "outside_c": 48,
+    "failed_asset": "ROOM02",
+    "truck_failure": "TRUCK02",
+    "supplier_capacity_reduction_pct": 40
+  },
+  {
+    "id": "demand_drop",
+    "demand_change_pct": -25
+  },
+  {
+    "id": "power_failure",
+    "power_outage_hours": 6
+  }
+]

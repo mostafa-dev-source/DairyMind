@@ -1,0 +1,5 @@
+customer_id,industry,accepted_class,daily_capacity_kg,price_qar_per_kg,transport_qar_per_kg,processing_qar_per_kg,qualification_required,verified_real_buyer
+SIM-1,dairy,surplus,1000,1.5,0.12,0.08,yes,no
+SIM-2,biogas,spoiled,1500,0.35,0.12,0.08,yes,no
+SIM-3,licensed_treatment,spoiled,5000,0,0.12,0.08,yes,no
+SIM-4,biomaterials,surplus,300,0.8,0.12,0.08,yes,no

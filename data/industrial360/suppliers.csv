@@ -1,0 +1,4 @@
+supplier_id,daily_capacity_l,lead_time_days,price_qar_per_l
+S1,6000,1,1.6
+S2,6000,2,1.7
+S3,6000,3,1.8
