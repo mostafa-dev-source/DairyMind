@@ -206,4 +206,4 @@ It has not been represented as a validated deployment at a real dairy facility. 
 
 ---
 
-Developed by **[Mostafa Kassem Bayram (MostafAI)](https://github.com/mostafa-dev-source)** — AI Engineer focused on applied AI, intelligent systems and optimization.
+Developed by **[Mostafa Bayram (MostafAI)](https://github.com/mostafa-dev-source)** — AI Engineer focused on applied AI, intelligent systems and optimization.
